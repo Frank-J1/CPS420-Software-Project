@@ -1,5 +1,5 @@
 html {
-    font-family: Poppins, sans-serif;
+    font-family: Roboto, sans-serif;
 }
 
 .full-container {
@@ -11,15 +11,22 @@ html {
 .category-container {
     height: 90%;
     width: 100%;
-    outline-style: solid;
+    background-color: rgb(229, 229, 229);
     border-radius: 10px;
     justify-content: flex-end;
     margin: 0 10px 0 10px;
 }
 
+.category-head {
+    display: flex;
+    padding: 0 10px;
+}
+.tc {
+    margin-left: auto;
+}
+
 .ticket {
-    outline-style: solid;
-    outline-color: rgb(122, 140, 255);
+    background-color: rgb(255, 255, 255);
     border-radius: 3px;
     margin: 10px;
     padding: 10px;
