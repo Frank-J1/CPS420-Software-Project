@@ -1,0 +1,29 @@
+html {
+    font-family: Poppins, sans-serif;
+}
+
+.full-container {
+    height: 90vh;
+    width: 90vw;
+    display: flex;
+}
+
+.category-container {
+    height: 90%;
+    width: 100%;
+    outline-style: solid;
+    border-radius: 10px;
+    justify-content: flex-end;
+    margin: 0 10px 0 10px;
+}
+
+.ticket {
+    outline-style: solid;
+    outline-color: rgb(122, 140, 255);
+    border-radius: 3px;
+    margin: 10px;
+    padding: 10px;
+}
+.ticket:hover {
+    cursor: pointer;
+}
