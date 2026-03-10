@@ -1,8 +1,8 @@
 stuff = [
-    {name: "New", tickets: ["Bug", "Bug", "Bug", "Bug"]},
-    {name: "In Progress", tickets: ["Bug"]},
-    {name: "Another one", tickets: ["Bug", "Bug", "Bug"]},
-    {name: "Done", tickets: ["Bug", "Bug", "Bug"]},
+    {name: "New", c:"#7CFF8D", tickets: ["Bug", "Bug", "Bug", "Bug"]},
+    {name: "In Progress", c:"#FFE67C", tickets: ["Bug"]},
+    {name: "Another one", c:"#FF7CEE", tickets: ["Bug", "Bug", "Bug"]},
+    {name: "Done", c:"#7CE1FF", tickets: ["Bug", "Bug", "Bug"]},
 ]
 
 function ticket(ticket) {
@@ -22,6 +22,7 @@ function category(category) {
     n.innerHTML = category.tickets.length;
     n.className = 'tc';
     he.className = 'category-head';
+    he.style.backgroundColor = category.c;
     he.appendChild(h); he.appendChild(n); c.appendChild(he);
     for(const tick of category.tickets) {
         c.appendChild(ticket(tick));

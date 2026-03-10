@@ -20,6 +20,7 @@ html {
 .category-head {
     display: flex;
     padding: 0 10px;
+    border-radius: 10px 10px 0 0;
 }
 .tc {
     margin-left: auto;
